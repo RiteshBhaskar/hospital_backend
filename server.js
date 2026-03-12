@@ -19,7 +19,7 @@ connectDB();
 app.use('/api', patientRoutes);
 // Test route
 app.get("/", (req, res) => {
-  res.send("Server running successfully 🚀");
+  res.send("Server running successfully ");
 });
 
 // Port
